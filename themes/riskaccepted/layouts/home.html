@@ -1,17 +1,25 @@
 {{ define "main" }}
+<div class="logo-wrap">
 <img src="/logo.png" alt="Risk Accepted logo" class="logo">
+</div>
 <div class="text">
 <h1>{{ .Site.Title }}</h1>
 <p>{{ .Site.Params.description }}</p>
 {{ .Content }}
 </div>
 <style>
-.logo {
-  /* Grow to fill space not used by the text block; never overflow it. */
+.logo-wrap {
+  /* Takes whatever vertical space the text block leaves. */
   flex: 1 1 0;
   min-height: 0;
+  width: 100%;
+  display: flex;
+}
+.logo {
+  /* Fill the wrap; contain keeps proportions. Padding lives in the artwork. */
+  flex: 1 1 0;
   min-width: 0;
-  max-width: 100%;
+  min-height: 0;
   object-fit: contain;
 }
 .text { flex: 0 0 auto; }
