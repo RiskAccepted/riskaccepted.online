@@ -1,0 +1,6 @@
+baseURL = 'https://riskaccepted.online/'
+languageCode = 'en-us'
+title = 'Risk Accepted'
+theme = 'riskaccepted'
+[params]
+  description = 'The Risk Accepted podcast'
