@@ -1,6 +1,19 @@
 {{ define "main" }}
-<img src="/logo.png" alt="Risk Accepted logo" style="max-width: 320px;">
+<img src="/logo.png" alt="Risk Accepted logo" class="logo">
+<div class="text">
 <h1>{{ .Site.Title }}</h1>
 <p>{{ .Site.Params.description }}</p>
 {{ .Content }}
+</div>
+<style>
+.logo {
+  /* Logo is square; cap by viewport width or by height remaining after text. */
+  width: min(100vw, calc(100svh - 9rem));
+  height: auto;
+  flex: 0 1 auto;
+  min-height: 0;
+}
+.text { flex: 0 0 auto; margin: 1rem; }
+h1 { margin: 0.25em 0; }
+</style>
 {{ end }}
