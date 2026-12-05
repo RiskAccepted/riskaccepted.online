@@ -7,13 +7,15 @@
 </div>
 <style>
 .logo {
-  /* Logo is square; cap by viewport width or by height remaining after text. */
-  width: min(100vw, calc(100svh - 9rem));
-  height: auto;
-  flex: 0 1 auto;
+  /* Grow to fill space not used by the text block; never overflow it. */
+  flex: 1 1 0;
   min-height: 0;
+  min-width: 0;
+  max-width: 100%;
+  object-fit: contain;
 }
-.text { flex: 0 0 auto; margin: 1rem; }
+.text { flex: 0 0 auto; }
 h1 { margin: 0.25em 0; }
+p { margin: 0.25em 0; }
 </style>
 {{ end }}
