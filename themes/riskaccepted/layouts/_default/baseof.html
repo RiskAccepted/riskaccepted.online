@@ -7,7 +7,7 @@
 <meta name="description" content="{{ .Site.Params.description }}">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap');
-html { height: 100%; }
+html, body { height: 100%; }
 body {
   font-family: 'JetBrains Mono', monospace;
   background: #000002;
@@ -17,26 +17,13 @@ body {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
+  justify-content: safe center;
   text-align: center;
-}
-/* Auto margins center .main when there is spare room and collapse to 0
-   when content fills the viewport (narrow screens), pinning the logo to
-   the top. Works everywhere; justify-content: safe center does not. */
-.main {
-  flex: 1 0 auto; /* fill body so auto margins cannot recover spare space */
-  margin-block: auto;
-  width: 100%;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 img { display: block; margin: 0 auto; }
 </style>
 </head>
 <body>
-<div class="main">
 {{ block "main" . }}{{ end }}
-</div>
 </body>
 </html>
